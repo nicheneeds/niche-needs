@@ -10,13 +10,13 @@ export interface Project {
 
 export const projects: Project[] = [
     {
-        id: "cluster-cluck",
-        title: "Cluster Cluck",
-        description: "Experience chaotic multiplayer chicken crossing.",
+        id: "hopmob",
+        title: "Hop Mob",
+        description: "Quick party rounds in your browser. Hop across a crumbling island and outlast your friends.",
         buttonText: "Play Now",
-        buttonLink: "https://www.clustercluck.io",
+        buttonLink: "https://hopmob.io",
         image: "/showcase-2.png",
-        video: "/cc.mp4"
+        video: "/hopmob.mp4"
     },
     /* 
     {

@@ -24,7 +24,7 @@ export function ProjectShowcase({ projects }: ProjectShowcaseProps) {
                                         muted
                                         playsInline
                                         preload="auto"
-                                        className="w-full h-auto block pointer-events-none scale-125 origin-center -translate-y-[6%]"
+                                        className="w-full h-auto block pointer-events-none"
                                     />
                                 </div>
                                 <div className="w-full max-w-[640px] flex flex-col gap-6 items-center">
